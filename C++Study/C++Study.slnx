@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lesson01_Variable/Lesson01_Variable.vcxproj" />
+  <Project Path="Lesson02_Operator/Lesson02_Operator.vcxproj" />
+  <Project Path="Lesson03_If/Lesson03_If.vcxproj" />
+</Solution>

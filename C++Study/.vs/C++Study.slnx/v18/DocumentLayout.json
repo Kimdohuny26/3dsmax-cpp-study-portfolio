@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA17CABE-0932-44B9-8D09-5E2022CB3A61}|Lesson03_If\\Lesson03_If.vcxproj|C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson03_If\\Lesson03_If.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DA17CABE-0932-44B9-8D09-5E2022CB3A61}|Lesson03_If\\Lesson03_If.vcxproj|solutionrelative:Lesson03_If\\Lesson03_If.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85AA4E56-DDB3-4B75-81D9-BAE5E49E7B50}|Lesson02_Operator\\Lesson02_Operator.vcxproj|C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson02_Operator\\Lesson02_Operator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{85AA4E56-DDB3-4B75-81D9-BAE5E49E7B50}|Lesson02_Operator\\Lesson02_Operator.vcxproj|solutionrelative:Lesson02_Operator\\Lesson02_Operator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6000F37-52FE-4337-B546-A4CA03C71C74}|Lesson01_Variable\\Lesson01_Variable.vcxproj|C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson01_Variable\\Lesson01_Variable.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A6000F37-52FE-4337-B546-A4CA03C71C74}|Lesson01_Variable\\Lesson01_Variable.vcxproj|solutionrelative:Lesson01_Variable\\Lesson01_Variable.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lesson03_If.cpp",
+              "DocumentMoniker": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson03_If\\Lesson03_If.cpp",
+              "RelativeDocumentMoniker": "Lesson03_If\\Lesson03_If.cpp",
+              "ToolTip": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson03_If\\Lesson03_If.cpp",
+              "RelativeToolTip": "Lesson03_If\\Lesson03_If.cpp",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAqwFAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-26T10:31:26.798Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lesson02_Operator.cpp",
+              "DocumentMoniker": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson02_Operator\\Lesson02_Operator.cpp",
+              "RelativeDocumentMoniker": "Lesson02_Operator\\Lesson02_Operator.cpp",
+              "ToolTip": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson02_Operator\\Lesson02_Operator.cpp",
+              "RelativeToolTip": "Lesson02_Operator\\Lesson02_Operator.cpp",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAqwNoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-26T09:52:25.575Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lesson01_Variable.cpp",
+              "DocumentMoniker": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson01_Variable\\Lesson01_Variable.cpp",
+              "RelativeDocumentMoniker": "Lesson01_Variable\\Lesson01_Variable.cpp",
+              "ToolTip": "C:\\Users\\hur48\\OneDrive\\Desktop\\My project\\C\u002B\u002BStudy\\Lesson01_Variable\\Lesson01_Variable.cpp",
+              "RelativeToolTip": "Lesson01_Variable\\Lesson01_Variable.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-26T09:31:13.231Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
