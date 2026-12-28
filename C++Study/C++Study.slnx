@@ -3,7 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Lesson01_Variable/Lesson01_Variable.vcxproj" />
-  <Project Path="Lesson02_Operator/Lesson02_Operator.vcxproj" />
-  <Project Path="Lesson03_If/Lesson03_If.vcxproj" />
+  <Project Path="Lesson01_Variable/Lesson01_Variable.vcxproj" Id="a6000f37-52fe-4337-b546-a4ca03c71c74" />
+  <Project Path="Lesson02_Operator/Lesson02_Operator.vcxproj" Id="85aa4e56-ddb3-4b75-81d9-bae5e49e7b50" />
+  <Project Path="Lesson03_If/Lesson03_If.vcxproj" Id="da17cabe-0932-44b9-8d09-5e2022cb3a61" />
+  <Project Path="Lesson04_Loop/Lesson04_Loop.vcxproj" Id="50e791a7-97be-4cb9-b750-03b371724aa4" />
 </Solution>
