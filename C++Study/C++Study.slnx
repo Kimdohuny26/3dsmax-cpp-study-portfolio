@@ -7,4 +7,5 @@
   <Project Path="Lesson02_Operator/Lesson02_Operator.vcxproj" Id="85aa4e56-ddb3-4b75-81d9-bae5e49e7b50" />
   <Project Path="Lesson03_If/Lesson03_If.vcxproj" Id="da17cabe-0932-44b9-8d09-5e2022cb3a61" />
   <Project Path="Lesson04_Loop/Lesson04_Loop.vcxproj" Id="50e791a7-97be-4cb9-b750-03b371724aa4" />
+  <Project Path="Lesson05_Function/Lesson05_Function.vcxproj" Id="abdb424a-1349-4964-8072-e6ff65ad49f1" />
 </Solution>
