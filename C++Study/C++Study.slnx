@@ -8,4 +8,5 @@
   <Project Path="Lesson03_If/Lesson03_If.vcxproj" Id="da17cabe-0932-44b9-8d09-5e2022cb3a61" />
   <Project Path="Lesson04_Loop/Lesson04_Loop.vcxproj" Id="50e791a7-97be-4cb9-b750-03b371724aa4" />
   <Project Path="Lesson05_Function/Lesson05_Function.vcxproj" Id="abdb424a-1349-4964-8072-e6ff65ad49f1" />
+  <Project Path="Lesson06_Array/Lesson06_Array.vcxproj" Id="a9d08ae9-1847-4895-b07d-69069317d262" />
 </Solution>

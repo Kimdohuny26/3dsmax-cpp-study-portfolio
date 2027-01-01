@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A9D08AE9-1847-4895-B07D-69069317D262}|Lesson06_Array\\Lesson06_Array.vcxproj|C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson06_Array\\Lesson06_Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A9D08AE9-1847-4895-B07D-69069317D262}|Lesson06_Array\\Lesson06_Array.vcxproj|solutionrelative:Lesson06_Array\\Lesson06_Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{ABDB424A-1349-4964-8072-E6FF65AD49F1}|Lesson05_Function\\Lesson05_Function.vcxproj|C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson05_Function\\Lesson05_Function.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{ABDB424A-1349-4964-8072-E6FF65AD49F1}|Lesson05_Function\\Lesson05_Function.vcxproj|solutionrelative:Lesson05_Function\\Lesson05_Function.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -31,14 +35,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Lesson05_Function.cpp",
-              "DocumentMoniker": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson05_Function\\Lesson05_Function.cpp",
-              "RelativeDocumentMoniker": "Lesson05_Function\\Lesson05_Function.cpp",
-              "ToolTip": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson05_Function\\Lesson05_Function.cpp",
-              "RelativeToolTip": "Lesson05_Function\\Lesson05_Function.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Title": "Lesson06_Array.cpp",
+              "DocumentMoniker": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson06_Array\\Lesson06_Array.cpp",
+              "RelativeDocumentMoniker": "Lesson06_Array\\Lesson06_Array.cpp",
+              "ToolTip": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson06_Array\\Lesson06_Array.cpp",
+              "RelativeToolTip": "Lesson06_Array\\Lesson06_Array.cpp",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAJMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-30T09:30:57.822Z",
+              "WhenOpened": "2027-01-01T10:43:27.4Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             },
@@ -57,6 +61,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Lesson05_Function.cpp",
+              "DocumentMoniker": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson05_Function\\Lesson05_Function.cpp",
+              "RelativeDocumentMoniker": "Lesson05_Function\\Lesson05_Function.cpp",
+              "ToolTip": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson05_Function\\Lesson05_Function.cpp",
+              "RelativeToolTip": "Lesson05_Function\\Lesson05_Function.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-30T09:30:57.822Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Lesson03_If.cpp",
               "DocumentMoniker": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson03_If\\Lesson03_If.cpp",
               "RelativeDocumentMoniker": "Lesson03_If\\Lesson03_If.cpp",
@@ -65,12 +83,11 @@
               "ViewState": "AgIAAAUAAAAAAAAAAAAqwFAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-26T10:31:26.798Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Lesson02_Operator.cpp",
               "DocumentMoniker": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson02_Operator\\Lesson02_Operator.cpp",
               "RelativeDocumentMoniker": "Lesson02_Operator\\Lesson02_Operator.cpp",
@@ -83,7 +100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Lesson01_Variable.cpp",
               "DocumentMoniker": "C:\\3dsmax-cpp-study-portfolio\\C\u002B\u002BStudy\\Lesson01_Variable\\Lesson01_Variable.cpp",
               "RelativeDocumentMoniker": "Lesson01_Variable\\Lesson01_Variable.cpp",
